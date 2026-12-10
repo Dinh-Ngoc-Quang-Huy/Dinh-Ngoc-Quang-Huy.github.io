@@ -412,7 +412,6 @@ const translations = {
   "metri.task_type":  { vi: "Khảo sát hiện trạng, kiểm tra và phối hợp cùng công ty kiểm định để xác định vị trí sửa chữa cải tạo, kiểm tra khả năng chịu lực chính của công trình. Kiểm tra khả năng sử dụng sau khi đã cải tạo, đề xuất phương án cải tạo và sửa chữa tối ưu đảm bảo về mặt kỹ thuật cũng như về mặt mỹ quan.", en: "Survey current conditions, test, and coordinate with the inspection company to identify repair and renovation locations, check the main load-bearing capacity. Inspect usability after renovation, propose optimal repair and renovation plans." },
   "metri.point1":     { vi: "Thiết kế kết cấu công trình trọng điểm.", en: "Structural design of key construction." },
   "metri.point2":     { vi: "Công trình cấp 1 với quy mô và tầm quan trọng cấp Quốc Gia.", en: "Grade 1 construction with national-level scale and importance." },
-  "metri.point3":     { vi: "Là di sản của TP.HCM.", en: "A heritage of HCMC." },
   "metri.point4":     { vi: "Tính toán và kiểm tra kết cấu theo TCVN.", en: "Calculate and check structure according to TCVN." },
   "metri.point5":     { vi: "Phối hợp với đội ngũ kiến trúc và MEP, phòng cháy chữa cháy.", en: "Coordinate with architectural, MEP, and firefighting teams." },
 
@@ -424,7 +423,6 @@ const translations = {
   "khanhhai.task_type":  { vi: "Khảo sát hiện trạng, kiểm tra và phối hợp cùng công ty kiểm định để xác định vị trí sửa chữa cải tạo, kiểm tra khả năng chịu lực chính của công trình. Kiểm tra khả năng sử dụng sau khi đã cải tạo, đề xuất phương án cải tạo và sửa chữa tối ưu đảm bảo về mặt kỹ thuật cũng như về mặt mỹ quan.", en: "Survey current conditions, test, and coordinate with the inspection company to identify repair and renovation locations, check the main load-bearing capacity. Inspect usability after renovation, propose optimal repair and renovation plans." },
   "khanhhai.point1":     { vi: "Thiết kế kết cấu công trình trọng điểm.", en: "Structural design of key construction." },
   "khanhhai.point2":     { vi: "Công trình cấp 1 với quy mô và tầm quan trọng cấp Quốc Gia.", en: "Grade 1 construction with national-level scale and importance." },
-  "khanhhai.point3":     { vi: "Là di sản của TP.HCM.", en: "A heritage of HCMC." },
   "khanhhai.point4":     { vi: "Tính toán và kiểm tra kết cấu theo TCVN.", en: "Calculate and check structure according to TCVN." },
   "khanhhai.point5":     { vi: "Phối hợp với đội ngũ kiến trúc và MEP, phòng cháy chữa cháy.", en: "Coordinate with architectural, MEP, and firefighting teams." },
 
