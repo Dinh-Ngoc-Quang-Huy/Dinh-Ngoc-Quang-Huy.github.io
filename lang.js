@@ -89,12 +89,59 @@ const translations = {
   "project.nhatha":      { vi: "Kiểm Định Khách Sạn Nhật Hạ", en: "Nhat Ha Hotel Inspection" },
 
   // ── Software ──
-  "software.title":     { vi: "Phần mềm tính toán",    en: "Calculation Software" },
+  "software.title":     { vi: "Phần mềm",              en: "Software" },
+  "software.view_more": { vi: "Xem thêm →",            en: "See more →" },
+  "software.filemanager": { vi: "QH File Manager",     en: "QH File Manager" },
+  "software.filemanager_desc": {
+    vi: "Trình quản lý file hai khung cho Windows: nhanh, gọn, tìm kiếm tức thì.",
+    en: "A two-pane file manager for Windows: fast, compact, with instant search."
+  },
+
+  // ── QR Code tool ──
+  "software.qrcode":      { vi: "Tạo mã QR", en: "QR Code Generator" },
+  "software.qrcode_desc": { vi: "Công cụ web miễn phí tạo mã QR theo phong cách riêng: màu sắc, khung, chữ và logo.",
+                            en: "A free web tool for custom QR codes: colors, frames, labels and logo." },
+  "software.open_tool":   { vi: "Dùng ngay", en: "Open tool" },
+
+  // ── QH File Manager page ──
+  "fm.page_title": { vi: "QH File Manager | Quang Huy", en: "QH File Manager | Quang Huy" },
+  "fm.desc":       { vi: "Trình quản lý file hai khung cho Windows, giao diện kiểu OneCommander. Nhanh, không đứng hình kể cả với thư mục hàng trăm nghìn file.",
+                     en: "A two-pane file manager for Windows with a OneCommander-like look. Fast, and it stays responsive even in folders with hundreds of thousands of files." },
+  "fm.download":   { vi: "⬇ Tải bản cài đặt 0.12.2 (~16 MB)", en: "⬇ Download installer 0.12.2 (~16 MB)" },
+  "fm.require":    { vi: "Yêu cầu Windows 10 (1809) trở lên, 64-bit. File chưa được ký số: nếu Windows hiện \"Windows protected your PC\", bấm More info → Run anyway.",
+                     en: "Requires Windows 10 (1809) or later, 64-bit. The file is not code-signed: if Windows shows \"Windows protected your PC\", click More info → Run anyway." },
+  "fm.f1_title":   { vi: "Hai khung song song", en: "Dual pane" },
+  "fm.f1":         { vi: "Mỗi bên có dải tab riêng ngay trên thanh tiêu đề, mở cùng một thư mục ở nhiều tab được.", en: "Each side has its own tab strip in the title bar, and one folder can be open in several tabs." },
+  "fm.f2_title":   { vi: "Cột Age", en: "Age column" },
+  "fm.f2":         { vi: "Thời gian kể từ lần sửa cuối, tô màu từ cam (vừa sửa) đến xanh dương (hơn một năm).", en: "Time since last change, colored from orange (just edited) to blue (over a year)." },
+  "fm.f3_title":   { vi: "Dark AMOLED", en: "Dark AMOLED" },
+  "fm.f3":         { vi: "Nền đen tuyền, cửa sổ màu đặc để chữ nét hơn.", en: "Pure black background and a solid window for crisper text." },
+  "fm.f4_title":   { vi: "Cỡ chữ 12–16 px", en: "Text size 12–16 px" },
+  "fm.f4":         { vi: "Chọn cỡ chữ chính, các chữ khác đổi theo tỷ lệ; chiều cao hàng chỉnh riêng.", en: "Pick the body text size and the rest scales with it; row height is set separately." },
+  "fm.f5_title":   { vi: "Sidebar dạng thẻ", en: "Card sidebar" },
+  "fm.f5":         { vi: "Ổ đĩa, This PC, Cloud, Favorites, History tách thành từng thẻ, dùng icon thật của Windows.", en: "Drives, This PC, Cloud, Favorites and History as separate cards, with real Windows icons." },
+  "fm.f6_title":   { vi: "Đường dẫn gọn", en: "Compact path bar" },
+  "fm.f6":         { vi: "Chữ nhỏ, các dấu phân cách sát nhau để hiện được đường dẫn dài.", en: "Small text and tight separators so long paths fit." },
+  "fm.f7_title":   { vi: "Tìm kiếm tức thì", en: "Instant search" },
+  "fm.f7":         { vi: "Tìm trong thư mục hoặc toàn ổ đĩa ngay khi gõ, mở bằng nút kính lúp hoặc Ctrl+F.", en: "Search a folder or whole drives as you type, from the magnifier button or Ctrl+F." },
+  "fm.f8_title":   { vi: "Downloads theo ngày", en: "Downloads by date" },
+  "fm.f8":         { vi: "Thư mục Downloads luôn nhóm theo ngày tải: Hôm nay, Hôm qua, Tuần này…", en: "Downloads stays grouped by date: Today, Yesterday, This week…" },
+  "fm.f9_title":   { vi: "Không telemetry", en: "No telemetry" },
+  "fm.f9":         { vi: "Giữ nguyên các tính năng của Arke: tab, workspace, xem trước, so sánh thư mục.", en: "Keeps all of Arke's features: tabs, workspaces, previews, folder comparison." },
+  "fm.credit_title": { vi: "Nguồn gốc và giấy phép", en: "Credits and license" },
+  "fm.credit":     { vi: "QH File Manager là bản tùy biến của Arke, phần mềm mã nguồn mở của Koimsurai. Phát hành theo giấy phép GNU AGPL-3.0, giống Arke.",
+                     en: "QH File Manager is a customized build of Arke, open-source software by Koimsurai. Released under the GNU AGPL-3.0 license, like Arke." },
+
+  // ── Quang Huy Tools page ──
+  "tools.page_title": { vi: "Quang Huy Tools | Quang Huy", en: "Quang Huy Tools | Quang Huy" },
+  "tools.lead":       { vi: "Các công cụ mình viết để làm việc nhanh hơn.", en: "Tools I wrote to get work done faster." },
+  "tools.soon_desc":  { vi: "Bạn cần tự động hóa việc gì trong công việc thiết kế?", en: "What would you like to automate in your design work?" },
+  "tools.idea":       { vi: "Gửi ý tưởng cho mình →", en: "Send me your idea →" },
   "software.label":     { vi: "SOFTWARE",              en: "SOFTWARE" },
   "software.qhtools":   { vi: "QH Tools (Excel Add-in)", en: "QH Tools (Excel Add-in)" },
   "software.qhtools_desc": {
-    vi: "Phần mềm được mình tự phát triển hỗ trợ tính toán kết cấu tự động cập nhật số liệu đồng bộ với ETABS/SAFE/SAP2000 bằng API.....",
-    en: "A self-developed software supporting structural computation with auto-synced data from ETABS/SAFE/SAP2000 via API....."
+    vi: "Phần mềm tính toán triển khai kết cấu, đồng bộ số liệu với ETABS/SAFE/SAP2000 bằng API.",
+    en: "Structural calculation and detailing software, synced with ETABS/SAFE/SAP2000 via API."
   },
 
   // ── Contact ──

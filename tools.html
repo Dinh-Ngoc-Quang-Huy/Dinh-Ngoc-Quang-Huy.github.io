@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="tools.page_title">Quang Huy Tools | Quang Huy</title>
+  <meta name="description" content="Quang Huy Tools — các phần mềm và công cụ do Đinh Ngọc Quang Huy phát triển: QH-Tools, QH File Manager, tạo mã QR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/QH_Tools.ico" type="image/x-icon">
+  <style>
+    .tools-head { padding: 72px 0 32px; }
+    .tools-head h1 { font-size: clamp(30px, 4vw, 40px); letter-spacing: -1px; margin-bottom: 8px; }
+    .tools-head .sub { margin: 0; }
+    .tools-grid { padding-bottom: 32px; }
+    .tools-grid .project { display: flex; flex-direction: column; scroll-margin-top: 90px; }
+    .tools-grid .project-body { display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+    .tools-grid .link { margin-top: auto; }
+    .tools-grid .project p { margin-bottom: 16px; }
+    .tools-note { color: var(--text-muted); font-size: 14px; padding-bottom: 64px; }
+    .tools-note a { color: var(--accent); }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container row">
+      <a href="index.html" class="logo">QuangHuy</a>
+
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="projects.html" data-i18n="nav.projects">Dự án</a>
+        <a href="tools.html" data-i18n="nav.software">Phần mềm</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" id="langToggle">
+          <button class="active" data-lang="vi">VIE</button>
+          <button data-lang="en">ENG</button>
+        </div>
+        <div class="theme-toggle" id="themeToggle">
+          <button class="active" id="themeDark" title="Dark mode">🌙</button>
+          <button id="themeLight" title="Light mode">☀️</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="tools-head">
+      <h1>Quang Huy Tools</h1>
+      <p class="sub" data-i18n="tools.lead">Các công cụ mình viết để làm việc nhanh hơn.</p>
+    </section>
+
+    <!-- Thêm công cụ mới: copy một khối <article class="project"> rồi sửa nội dung -->
+    <div class="grid tools-grid">
+      <article class="project" style="--i:0" id="qh-tools">
+        <div class="project-img-wrap">
+          <img src="images/QHTools.png" alt="QH-Tools" class="project-image" />
+        </div>
+        <div class="project-body">
+          <h3 data-i18n="software.qhtools">QH Tools (Excel Add-in)</h3>
+          <p data-i18n="software.qhtools_desc">Phần mềm tính toán triển khai kết cấu, đồng bộ số liệu với ETABS/SAFE/SAP2000 bằng API.</p>
+          <a class="link" href="software/QHTools.html" data-i18n="projects.detail">Xem chi tiết</a>
+        </div>
+      </article>
+
+      <article class="project" style="--i:1" id="file-manager">
+        <div class="project-img-wrap">
+          <img src="images/QHFileManager.png" alt="QH File Manager" class="project-image" />
+        </div>
+        <div class="project-body">
+          <h3>QH File Manager</h3>
+          <p data-i18n="software.filemanager_desc">Trình quản lý file hai khung cho Windows: nhanh, gọn, tìm kiếm tức thì.</p>
+          <a class="link" href="software/QHFileManager.html" data-i18n="projects.detail">Xem chi tiết</a>
+        </div>
+      </article>
+
+      <article class="project" style="--i:2" id="qr-code">
+        <div class="project-img-wrap">
+          <img src="images/QRCode.svg" alt="QH QR Code" class="project-image" />
+        </div>
+        <div class="project-body">
+          <h3 data-i18n="software.qrcode">Tạo mã QR</h3>
+          <p data-i18n="software.qrcode_desc">Công cụ web miễn phí tạo mã QR theo phong cách riêng: màu sắc, khung, chữ và logo.</p>
+          <a class="link" href="https://dinh-ngoc-quang-huy.github.io/QR-Code/" target="_blank" rel="noopener noreferrer" data-i18n="software.open_tool">Dùng ngay</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="tools-note">
+      <span data-i18n="tools.soon_desc">Bạn cần tự động hóa việc gì trong công việc thiết kế?</span>
+      <a href="index.html#contact" data-i18n="tools.idea">Gửi ý tưởng cho mình →</a>
+    </p>
+
+    <footer class="footer">© <span id="year"></span> <span data-i18n="footer.copy">Đinh Ngọc Quang Huy</span></footer>
+  </main>
+
+  <script src="lang.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const themeDark = document.getElementById("themeDark");
+    const themeLight = document.getElementById("themeLight");
+    function setTheme(mode) {
+      const light = mode === "light";
+      document.body.classList.toggle("light", light);
+      themeLight.classList.toggle("active", light);
+      themeDark.classList.toggle("active", !light);
+      localStorage.setItem("portfolio-theme", mode);
+    }
+    setTheme(localStorage.getItem("portfolio-theme") || "dark");
+    themeDark.addEventListener("click", () => setTheme("dark"));
+    themeLight.addEventListener("click", () => setTheme("light"));
+
+    const langBtns = document.querySelectorAll("#langToggle button");
+    function markLang(lang) {
+      langBtns.forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+    }
+    langBtns.forEach(b => b.addEventListener("click", () => {
+      markLang(b.dataset.lang);
+      applyLanguage(b.dataset.lang);
+    }));
+    markLang(localStorage.getItem("portfolio-lang") || "vi");
+
+    const mainNav = document.getElementById("mainNav");
+    document.getElementById("menuBtn").addEventListener("click", () => mainNav.classList.toggle("open"));
+    mainNav.addEventListener("click", () => mainNav.classList.remove("open"));
+  </script>
+</body>
+
+</html>

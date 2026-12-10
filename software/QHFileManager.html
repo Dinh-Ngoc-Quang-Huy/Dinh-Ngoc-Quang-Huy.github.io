@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="fm.page_title">QH File Manager | Quang Huy</title>
+  <meta name="description" content="QH File Manager — trình quản lý file hai khung cho Windows, dựa trên Arke.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" href="../images/QH_Tools.ico" type="image/x-icon">
+  <style>
+    .software-container { max-width: 1100px !important; }
+    .fm-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+    .fm-note { color: var(--text-muted); font-size: 13px; margin-bottom: 32px; }
+    .fm-cover { width: 100%; height: auto; display: block; margin: 0 0 40px; border-radius: var(--radius-lg); border: 1px solid var(--border); }
+    .fm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+    .fm-grid .detail-card { margin: 0; padding: 20px; }
+    .fm-grid h3 { font-size: 16px; margin-bottom: 8px; }
+    .fm-grid p, .detail-card > p { color: var(--text-secondary); font-size: 14px; }
+    .detail-card a { color: var(--accent); }
+    @media (max-width: 900px) { .fm-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .fm-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row">
+      <a href="../index.html" class="logo">QuangHuy</a>
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="mainNav">
+        <a href="../index.html#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="../projects.html" data-i18n="nav.projects">Dự án</a>
+        <a href="../tools.html" data-i18n="nav.software">Phần mềm</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" id="langToggle">
+          <button class="active" data-lang="vi">VIE</button>
+          <button data-lang="en">ENG</button>
+        </div>
+        <div class="theme-toggle" id="themeToggle">
+          <button class="active" id="themeDark">🌙</button>
+          <button id="themeLight">☀️</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="project-detail software-container">
+      <a class="btn" href="../tools.html#file-manager" style="margin-bottom:24px;" data-i18n="soft.back_home">← Quay lại</a>
+
+      <span class="section-label" data-i18n="soft.detail">CHI TIẾT PHẦN MỀM</span>
+      <h1>QH File Manager</h1>
+      <p class="detail-desc" data-i18n="fm.desc">Trình quản lý file hai khung cho Windows, giao diện kiểu OneCommander. Nhanh, không đứng hình kể cả với thư mục hàng trăm nghìn file.</p>
+
+      <div class="fm-actions">
+        <a class="btn primary" href="https://github.com/Dinh-Ngoc-Quang-Huy/QHFileManager/releases/download/v0.12.2-qh1/QHFileManager-0.12.2-setup.exe" data-i18n="fm.download">⬇ Tải bản cài đặt 0.12.2 (~16 MB)</a>      </div>
+      <p class="fm-note" data-i18n="fm.require">Yêu cầu Windows 10 (1809) trở lên, 64-bit. File chưa được ký số: nếu Windows hiện "Windows protected your PC", bấm More info → Run anyway.</p>
+
+      <img class="fm-cover" src="../images/QHFileManager.png" alt="QH File Manager" />
+
+      <div class="fm-grid">
+        <div class="detail-card">
+          <h3 data-i18n="fm.f1_title">Hai khung song song</h3>
+          <p data-i18n="fm.f1">Mỗi bên có dải tab riêng ngay trên thanh tiêu đề, mở cùng một thư mục ở nhiều tab được.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f2_title">Cột Age</h3>
+          <p data-i18n="fm.f2">Thời gian kể từ lần sửa cuối, tô màu từ cam (vừa sửa) đến xanh dương (hơn một năm).</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f3_title">Dark AMOLED</h3>
+          <p data-i18n="fm.f3">Nền đen tuyền, cửa sổ màu đặc để chữ nét hơn.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f4_title">Cỡ chữ 12–16 px</h3>
+          <p data-i18n="fm.f4">Chọn cỡ chữ chính, các chữ khác đổi theo tỷ lệ; chiều cao hàng chỉnh riêng.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f5_title">Sidebar dạng thẻ</h3>
+          <p data-i18n="fm.f5">Ổ đĩa, This PC, Cloud, Favorites, History tách thành từng thẻ, dùng icon thật của Windows.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f6_title">Đường dẫn gọn</h3>
+          <p data-i18n="fm.f6">Chữ nhỏ, các dấu phân cách sát nhau để hiện được đường dẫn dài.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f7_title">Tìm kiếm tức thì</h3>
+          <p data-i18n="fm.f7">Tìm trong thư mục hoặc toàn ổ đĩa ngay khi gõ, mở bằng nút kính lúp hoặc Ctrl+F.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f8_title">Downloads theo ngày</h3>
+          <p data-i18n="fm.f8">Thư mục Downloads luôn nhóm theo ngày tải: Hôm nay, Hôm qua, Tuần này…</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="fm.f9_title">Không telemetry</h3>
+          <p data-i18n="fm.f9">Giữ nguyên các tính năng của Arke: tab, workspace, xem trước, so sánh thư mục.</p>
+        </div>
+      </div>
+
+      <div class="detail-card">
+        <h2 data-i18n="fm.credit_title">Nguồn gốc và giấy phép</h2>
+        <p data-i18n="fm.credit">QH File Manager là bản tùy biến của Arke, phần mềm mã nguồn mở của Koimsurai. Phát hành theo giấy phép GNU AGPL-3.0, giống Arke.</p>
+        <p><a href="https://github.com/Koimsurai/Arke" target="_blank" rel="noopener noreferrer">Arke © Koimsurai ↗</a></p>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> <span data-i18n="footer.copy">Đinh Ngọc Quang Huy</span></footer>
+  </main>
+
+  <script src="../lang.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const themeDark = document.getElementById("themeDark");
+    const themeLight = document.getElementById("themeLight");
+    function setTheme(mode) {
+      const light = mode === "light";
+      document.body.classList.toggle("light", light);
+      themeLight.classList.toggle("active", light);
+      themeDark.classList.toggle("active", !light);
+      localStorage.setItem("portfolio-theme", mode);
+    }
+    setTheme(localStorage.getItem("portfolio-theme") || "dark");
+    themeDark.addEventListener("click", () => setTheme("dark"));
+    themeLight.addEventListener("click", () => setTheme("light"));
+
+    const langBtns = document.querySelectorAll("#langToggle button");
+    function markLang(lang) {
+      langBtns.forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+    }
+    langBtns.forEach(b => b.addEventListener("click", () => {
+      markLang(b.dataset.lang);
+      applyLanguage(b.dataset.lang);
+    }));
+    markLang(localStorage.getItem("portfolio-lang") || "vi");
+
+    document.getElementById("menuBtn").addEventListener("click", () => {
+      document.getElementById("mainNav").classList.toggle("open");
+    });
+  </script>
+</body>
+</html>
