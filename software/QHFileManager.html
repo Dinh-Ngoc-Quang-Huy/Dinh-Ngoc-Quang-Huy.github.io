@@ -57,7 +57,11 @@
       <p class="detail-desc" data-i18n="fm.desc">Trình quản lý file hai khung cho Windows, giao diện kiểu OneCommander. Nhanh, không đứng hình kể cả với thư mục hàng trăm nghìn file.</p>
 
       <div class="fm-actions">
-        <a class="btn primary" href="https://github.com/Dinh-Ngoc-Quang-Huy/QHFileManager/releases/download/v0.12.2-qh1/QHFileManager-0.12.2-setup.exe" data-i18n="fm.download">⬇ Tải bản cài đặt 0.12.2 (~16 MB)</a>      </div>
+        <!-- Link, số phiên bản và dung lượng được lấy tự động từ GitHub Releases (xem script cuối trang) -->
+        <a class="btn primary" id="download" href="https://github.com/Dinh-Ngoc-Quang-Huy/QHFileManager/releases/latest">
+          <span data-i18n="fm.download">⬇ Tải bản cài đặt</span><span id="release"></span>
+        </a>
+      </div>
       <p class="fm-note" data-i18n="fm.require">Yêu cầu Windows 10 (1809) trở lên, 64-bit. File chưa được ký số: nếu Windows hiện "Windows protected your PC", bấm More info → Run anyway.</p>
 
       <img class="fm-cover" src="../images/QHFileManager.png" alt="QH File Manager" />
@@ -141,6 +145,19 @@
     document.getElementById("menuBtn").addEventListener("click", () => {
       document.getElementById("mainNav").classList.toggle("open");
     });
+
+    // Lấy bản phát hành mới nhất. Nếu lỗi, nút vẫn dẫn tới trang Releases mới nhất.
+    fetch("https://api.github.com/repos/Dinh-Ngoc-Quang-Huy/QHFileManager/releases/latest")
+      .then(res => res.ok ? res.json() : Promise.reject(res.status))
+      .then(release => {
+        const file = release.assets.find(a => a.name.endsWith("-setup.exe"));
+        if (!file) return;
+        const version = release.tag_name.replace(/^v/, "");
+        const size = Math.round(file.size / 1e6);
+        document.getElementById("download").href = file.browser_download_url;
+        document.getElementById("release").textContent = ` ${version} (~${size} MB)`;
+      })
+      .catch(err => console.warn("Không lấy được bản mới nhất:", err));
   </script>
 </body>
 </html>

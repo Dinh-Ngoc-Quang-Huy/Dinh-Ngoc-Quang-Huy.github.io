@@ -107,7 +107,7 @@ const translations = {
   "fm.page_title": { vi: "QH File Manager | Quang Huy", en: "QH File Manager | Quang Huy" },
   "fm.desc":       { vi: "Trình quản lý file hai khung cho Windows, giao diện kiểu OneCommander. Nhanh, không đứng hình kể cả với thư mục hàng trăm nghìn file.",
                      en: "A two-pane file manager for Windows with a OneCommander-like look. Fast, and it stays responsive even in folders with hundreds of thousands of files." },
-  "fm.download":   { vi: "⬇ Tải bản cài đặt 0.12.2 (~16 MB)", en: "⬇ Download installer 0.12.2 (~16 MB)" },
+  "fm.download":   { vi: "⬇ Tải bản cài đặt", en: "⬇ Download installer" },
   "fm.require":    { vi: "Yêu cầu Windows 10 (1809) trở lên, 64-bit. File chưa được ký số: nếu Windows hiện \"Windows protected your PC\", bấm More info → Run anyway.",
                      en: "Requires Windows 10 (1809) or later, 64-bit. The file is not code-signed: if Windows shows \"Windows protected your PC\", click More info → Run anyway." },
   "fm.f1_title":   { vi: "Hai khung song song", en: "Dual pane" },
