@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="game.page_title">Ném Đá Giấu Tay | Quang Huy</title>
+<meta name="description" content="Ném Đá Giấu Tay — game ném tọa độ nhiều người chơi với đấu máy, chơi chung và online.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../images/QH_Tools.ico" type="image/x-icon">
+<style>.game-shot{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:var(--radius-lg);margin:22px 0}.game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}.game-grid .detail-card{margin:0}.game-note{color:var(--text-muted);font-size:13px;margin:10px 0 20px}@media(max-width:700px){.game-grid{grid-template-columns:1fr}}</style>
+</head><body>
+<header class="topbar"><div class="container row"><a href="../index.html" class="logo">QuangHuy</a><button class="hamburger" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+<nav class="nav"><a href="../index.html#about" data-i18n="nav.about">Giới thiệu</a><a href="../projects.html" data-i18n="nav.projects">Dự án</a><a href="../tools.html" data-i18n="nav.software">Phần mềm</a><a href="../index.html#contact" data-i18n="nav.contact">Liên hệ</a></nav>
+<div class="header-actions"><div class="lang-toggle" id="langToggle"><button class="active" data-lang="vi">VIE</button><button data-lang="en">ENG</button></div><div class="theme-toggle" id="themeToggle"><button class="active" id="themeDark" title="Dark mode">🌙</button><button id="themeLight" title="Light mode">☀️</button></div><a class="btn" href="../index.html" data-i18n="soft.back">← Về trang chủ</a></div></div></header>
+<main class="container"><section class="project-detail">
+<a class="btn" href="../index.html#entertainment" style="margin-bottom:24px" data-i18n="soft.back_home">← Quay lại</a><span class="section-label" data-i18n="entertainment.label">ENTERTAINMENT</span>
+<h1 data-i18n="game.title">Ném Đá Giấu Tay</h1><p class="detail-desc" data-i18n="game.desc">Game ném tọa độ nhiều người chơi lấy cảm hứng từ Party Animals và Gunny Online. Chọn thú cưng, căn góc và lực ném để thi đấu cùng bạn bè.</p>
+<div class="fm-actions"><a class="btn primary" href="https://nem-da-giau-tay.onrender.com/" target="_blank" rel="noopener noreferrer" data-i18n="game.play">▶ Chơi ngay</a><a class="btn" href="https://dinh-ngoc-quang-huy.github.io/Nem-Da-Giau-Tay/" target="_blank" rel="noopener noreferrer" data-i18n="game.fallback">Bản dự phòng (Đấu Máy / Chung Máy)</a></div>
+<p class="game-note" data-i18n="game.note">Máy chủ Render có thể cần khoảng 30 giây để khởi động nếu vừa ngủ.</p>
+<div class="game-grid"><div class="detail-card"><h3 data-i18n="game.f1_title">Thú cưng 3D</h3><p data-i18n="game.f1">Chọn nhân vật thú cưng với hoạt ảnh riêng.</p></div><div class="detail-card"><h3 data-i18n="game.f2_title">Vũ khí vui nhộn</h3><p data-i18n="game.f2">Nhiều loại vũ khí, hiệu ứng và vật phẩm hỗ trợ.</p></div><div class="detail-card"><h3 data-i18n="game.f3_title">Nhiều cách chơi</h3><p data-i18n="game.f3">Đấu máy, chơi chung trên một máy hoặc online 1v1 và 2v2.</p></div></div>
+<img class="game-shot" src="../images/NemDaGiauTay-cover.png" alt="Màn hình chọn thú cưng và chế độ chơi"><img class="game-shot" src="../images/NemDaGiauTay-gameplay.png" alt="Ảnh trận đấu nhiều người chơi trong Ném Đá Giấu Tay">
+</section><footer class="footer">© <span id="year"></span> <span data-i18n="footer.copy">Đinh Ngọc Quang Huy</span></footer></main>
+<script src="../lang.js"></script><script>
+document.getElementById("year").textContent=new Date().getFullYear();const dark=document.getElementById("themeDark"),light=document.getElementById("themeLight");
+function setTheme(mode){const on=mode==="light";document.body.classList.toggle("light",on);light.classList.toggle("active",on);dark.classList.toggle("active",!on);localStorage.setItem("portfolio-theme",mode)}
+setTheme(localStorage.getItem("portfolio-theme")||"dark");dark.addEventListener("click",()=>setTheme("dark"));light.addEventListener("click",()=>setTheme("light"));
+const langBtns=document.querySelectorAll("#langToggle button");function markLang(lang){langBtns.forEach(b=>b.classList.toggle("active",b.dataset.lang===lang))}
+langBtns.forEach(b=>b.addEventListener("click",()=>{markLang(b.dataset.lang);applyLanguage(b.dataset.lang)}));markLang(localStorage.getItem("portfolio-lang")||"vi");
+document.getElementById("menuBtn").addEventListener("click",()=>document.querySelector(".nav").classList.toggle("open"));
+</script></body></html>

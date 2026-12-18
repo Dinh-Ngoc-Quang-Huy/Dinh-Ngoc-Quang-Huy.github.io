@@ -454,6 +454,44 @@ const translations = {
   "qhtools.feat8": { vi: "Phần mềm vẽ móng cọc tự động hình dạng bất kỳ.", en: "Auto-draw pile foundations of any shape." },
   "qhtools.feat9": { vi: "Phần mềm dọn rác từ Etabs/Safe/Sap2000/AutoCAD.", en: "Cleanup tool for Etabs/Safe/Sap2000/AutoCAD." },
 
+
+  // ── QH Music ──
+  "software.qhmusic": { vi: "QH Music", en: "QH Music" },
+  "software.qhmusic_desc": { vi: "Trình phát YouTube Music trên desktop với lời bài hát đồng bộ, tải nhạc và phòng nghe chung.", en: "A desktop YouTube Music player with synchronized lyrics, downloads, and listening rooms." },
+  "qhmusic.page_title": { vi: "QH Music | Quang Huy", en: "QH Music | Quang Huy" },
+  "qhmusic.title": { vi: "QH Music", en: "QH Music" },
+  "qhmusic.desc": { vi: "Trình phát YouTube Music dành cho Windows. Nghe nhạc, xem lời bài hát đồng bộ, tải nhạc và cùng nghe trong phòng chung.", en: "A YouTube Music player for Windows. Listen to music, follow synchronized lyrics, download tracks, and listen together in shared rooms." },
+  "qhmusic.download": { vi: "⬇ Tải bản cài đặt", en: "⬇ Download installer" },
+  "qhmusic.require": { vi: "Bản cài Windows x64 chưa được ký số. QH Music là dự án độc lập, không liên kết với Google hay YouTube. Last.fm hiện không có trong bản này.", en: "The Windows x64 installer is unsigned. QH Music is independent and is not affiliated with Google or YouTube. Last.fm is unavailable in this build." },
+  "qhmusic.f1_title": { vi: "Nghe YouTube Music", en: "YouTube Music player" },
+  "qhmusic.f1": { vi: "Trình phát desktop độc lập với thư viện nhạc quen thuộc.", en: "An independent desktop player with a familiar music library." },
+  "qhmusic.f2_title": { vi: "Lời bài hát đồng bộ", en: "Synchronized lyrics" },
+  "qhmusic.f2": { vi: "Theo dõi lời bài hát đồng bộ với phần nhạc đang phát.", en: "Follow lyrics synchronized with the currently playing track." },
+  "qhmusic.f3_title": { vi: "Tải nhạc", en: "Downloads" },
+  "qhmusic.f3": { vi: "Lưu bài hát để nghe lại theo tính năng ứng dụng hỗ trợ.", en: "Save tracks for later using the app's download feature." },
+  "qhmusic.f4_title": { vi: "Phòng nghe chung", en: "Listening rooms" },
+  "qhmusic.f4": { vi: "Cùng nghe nhạc với bạn bè trong phòng chung.", en: "Listen together with friends in shared rooms." },
+  "qhmusic.credit_title": { vi: "Nguồn gốc", en: "Credits" },
+  "qhmusic.credit": { vi: "QH Music là nhánh độc lập của ytm-rs do grapedjuice và các cộng tác viên phát triển, phát hành theo giấy phép GPL-3.0-only.", en: "QH Music is an independent fork of ytm-rs by grapedjuice and contributors, distributed under GPL-3.0-only." },
+  "entertainment.label": { vi: "ENTERTAINMENT", en: "ENTERTAINMENT" },
+  "entertainment.title": { vi: "Giải trí", en: "Entertainment" },
+  "entertainment.game_title": { vi: "Trò chơi Ném Đá Giấu Tay", en: "Ném Đá Giấu Tay" },
+  "entertainment.game_desc": { vi: "Game ném tọa độ nhiều người chơi với thú cưng 3D, nhiều vũ khí và chế độ đấu máy, chơi chung hoặc online.", en: "A multiplayer trajectory game with 3D pets, varied weapons, and AI, local multiplayer, or online modes." },
+  "entertainment.play": { vi: "▶ Chơi ngay", en: "▶ Play now" },
+  "entertainment.details": { vi: "Xem chi tiết", en: "Details" },
+  "game.page_title": { vi: "Ném Đá Giấu Tay | Quang Huy", en: "Ném Đá Giấu Tay | Quang Huy" },
+  "game.title": { vi: "Ném Đá Giấu Tay", en: "Ném Đá Giấu Tay" },
+  "game.desc": { vi: "Game ném tọa độ nhiều người chơi lấy cảm hứng từ Party Animals và Gunny Online. Chọn thú cưng, căn góc và lực ném để thi đấu cùng bạn bè.", en: "A multiplayer trajectory game inspired by Party Animals and Gunny Online. Pick a pet, aim your angle and power, and play with friends." },
+  "game.play": { vi: "▶ Chơi ngay", en: "▶ Play now" },
+  "game.fallback": { vi: "Bản dự phòng (Đấu Máy / Chung Máy)", en: "Backup version (AI / local multiplayer)" },
+  "game.note": { vi: "Máy chủ Render có thể cần khoảng 30 giây để khởi động nếu vừa ngủ.", en: "The Render server may take about 30 seconds to wake after idling." },
+  "game.f1_title": { vi: "Thú cưng 3D", en: "3D pets" },
+  "game.f1": { vi: "Chọn nhân vật thú cưng với hoạt ảnh riêng.", en: "Choose a pet character with its own animations." },
+  "game.f2_title": { vi: "Vũ khí vui nhộn", en: "Playful weapons" },
+  "game.f2": { vi: "Nhiều loại vũ khí, hiệu ứng và vật phẩm hỗ trợ.", en: "A variety of weapons, effects, and support items." },
+  "game.f3_title": { vi: "Nhiều cách chơi", en: "Multiple modes" },
+  "game.f3": { vi: "Đấu máy, chơi chung trên một máy hoặc online 1v1 và 2v2.", en: "Play AI, local multiplayer, or online 1v1 and 2v2 matches." }
+
 };
 
 // ── Apply translations ──

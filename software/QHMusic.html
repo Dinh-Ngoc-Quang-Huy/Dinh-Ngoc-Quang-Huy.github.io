@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="qhmusic.page_title">QH Music | Quang Huy</title>
+<meta name="description" content="QH Music — trình phát YouTube Music desktop với lời bài hát đồng bộ, tải nhạc và phòng nghe chung.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../images/QH_Tools.ico" type="image/x-icon">
+<style>.music-cover{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:var(--radius-lg);margin:30px 0}.music-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.music-grid .detail-card{margin:0}.music-note{color:var(--text-muted);font-size:13px;margin:10px 0 24px}@media(max-width:640px){.music-grid{grid-template-columns:1fr}}</style>
+</head><body>
+<header class="topbar"><div class="container row">
+<a href="../index.html" class="logo">QuangHuy</a><button class="hamburger" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+<nav class="nav" id="mainNav"><a href="../index.html#about" data-i18n="nav.about">Giới thiệu</a><a href="../projects.html" data-i18n="nav.projects">Dự án</a><a href="../tools.html" data-i18n="nav.software">Phần mềm</a><a href="../index.html#contact" data-i18n="nav.contact">Liên hệ</a></nav>
+<div class="header-actions"><div class="lang-toggle" id="langToggle"><button class="active" data-lang="vi">VIE</button><button data-lang="en">ENG</button></div><div class="theme-toggle" id="themeToggle"><button class="active" id="themeDark" title="Dark mode">🌙</button><button id="themeLight" title="Light mode">☀️</button></div><a class="btn" href="../tools.html" data-i18n="soft.back">← Về trang chủ</a></div>
+</div></header>
+<main class="container"><section class="project-detail">
+<a class="btn" href="../index.html#software" style="margin-bottom:24px" data-i18n="soft.back_home">← Quay lại</a><span class="section-label" data-i18n="soft.detail">CHI TIẾT PHẦN MỀM</span>
+<h1 data-i18n="qhmusic.title">QH Music</h1><p class="detail-desc" data-i18n="qhmusic.desc">Trình phát YouTube Music dành cho Windows. Nghe nhạc, xem lời bài hát đồng bộ, tải nhạc và cùng nghe trong phòng chung.</p>
+<div class="fm-actions"><a class="btn primary" id="qhmusic-download" href="https://github.com/Dinh-Ngoc-Quang-Huy/QHMusic/releases/latest" target="_blank" rel="noopener noreferrer"><span data-i18n="qhmusic.download">⬇ Tải bản cài đặt</span><span id="qhmusic-release"></span></a><a class="btn" href="https://github.com/Dinh-Ngoc-Quang-Huy/QHMusic/releases" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a></div>
+<p class="music-note" data-i18n="qhmusic.require">Bản cài Windows x64 chưa được ký số. QH Music là dự án độc lập, không liên kết với Google hay YouTube. Last.fm hiện không có trong bản này.</p>
+<img class="music-cover" src="../images/QHMusic.png" alt="Giao diện trình phát QH Music">
+<div class="music-grid">
+<div class="detail-card"><h3 data-i18n="qhmusic.f1_title">Nghe YouTube Music</h3><p data-i18n="qhmusic.f1">Trình phát desktop độc lập với thư viện nhạc quen thuộc.</p></div>
+<div class="detail-card"><h3 data-i18n="qhmusic.f2_title">Lời bài hát đồng bộ</h3><p data-i18n="qhmusic.f2">Theo dõi lời bài hát đồng bộ với phần nhạc đang phát.</p></div>
+<div class="detail-card"><h3 data-i18n="qhmusic.f3_title">Tải nhạc</h3><p data-i18n="qhmusic.f3">Lưu bài hát để nghe lại theo tính năng ứng dụng hỗ trợ.</p></div>
+<div class="detail-card"><h3 data-i18n="qhmusic.f4_title">Phòng nghe chung</h3><p data-i18n="qhmusic.f4">Cùng nghe nhạc với bạn bè trong phòng chung.</p></div></div>
+<div class="detail-card"><h2 data-i18n="qhmusic.credit_title">Nguồn gốc</h2><p data-i18n="qhmusic.credit">QH Music là nhánh độc lập của ytm-rs do grapedjuice và các cộng tác viên phát triển, phát hành theo giấy phép GPL-3.0-only.</p><p><a href="https://github.com/grapedjuice/ytm-rs" target="_blank" rel="noopener noreferrer">ytm-rs ↗</a> · <a href="https://github.com/Dinh-Ngoc-Quang-Huy/QHMusic" target="_blank" rel="noopener noreferrer">QHMusic ↗</a></p></div>
+</section><footer class="footer">© <span id="year"></span> <span data-i18n="footer.copy">Đinh Ngọc Quang Huy</span></footer></main>
+<script src="../lang.js"></script><script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const dark=document.getElementById("themeDark"),light=document.getElementById("themeLight");
+function setTheme(mode){const on=mode==="light";document.body.classList.toggle("light",on);light.classList.toggle("active",on);dark.classList.toggle("active",!on);localStorage.setItem("portfolio-theme",mode)}
+setTheme(localStorage.getItem("portfolio-theme")||"dark");dark.addEventListener("click",()=>setTheme("dark"));light.addEventListener("click",()=>setTheme("light"));
+const langBtns=document.querySelectorAll("#langToggle button");function markLang(lang){langBtns.forEach(b=>b.classList.toggle("active",b.dataset.lang===lang))}
+langBtns.forEach(b=>b.addEventListener("click",()=>{markLang(b.dataset.lang);applyLanguage(b.dataset.lang)}));markLang(localStorage.getItem("portfolio-lang")||"vi");
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("mainNav").classList.toggle("open"));
+fetch("https://api.github.com/repos/Dinh-Ngoc-Quang-Huy/QHMusic/releases/latest").then(r=>r.ok?r.json():Promise.reject(r.status)).then(r=>{const a=r.assets.find(x=>/setup.*\.exe$/i.test(x.name));if(!a)return;document.getElementById("qhmusic-download").href=a.browser_download_url;document.getElementById("qhmusic-release").textContent=" "+r.tag_name.replace(/^v/,"")+" (~"+Math.round(a.size/1e6)+" MB)"}).catch(e=>console.warn("Không lấy được bản QH Music mới nhất:",e));
+</script></body></html>
