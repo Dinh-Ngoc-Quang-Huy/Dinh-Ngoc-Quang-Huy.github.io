@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="qhtube.page_title">QHTube | Quang Huy</title>
+  <meta name="description" content="QHTube — ứng dụng xem YouTube và nghe nhạc trên Windows.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" href="../images/QH_Tools.ico" type="image/x-icon">
+  <style>
+    .software-container { max-width: 1100px !important; }
+    .fm-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+    .fm-note { color: var(--text-muted); font-size: 13px; margin-bottom: 32px; }
+    .fm-cover { width: 100%; height: auto; display: block; margin: 0 0 40px; border-radius: var(--radius-lg); border: 1px solid var(--border); }
+    .fm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+    .fm-grid .detail-card { margin: 0; padding: 20px; }
+    .fm-grid h3 { font-size: 16px; margin-bottom: 8px; }
+    .fm-grid p, .detail-card > p { color: var(--text-secondary); font-size: 14px; }
+    .detail-card a { color: var(--accent); }
+    @media (max-width: 900px) { .fm-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .fm-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row">
+      <a href="../index.html" class="logo">QuangHuy</a>
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="mainNav">
+        <a href="../index.html#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="../projects.html" data-i18n="nav.projects">Dự án</a>
+        <a href="../tools.html" data-i18n="nav.software">Phần mềm</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" id="langToggle">
+          <button class="active" data-lang="vi">VIE</button>
+          <button data-lang="en">ENG</button>
+        </div>
+        <div class="theme-toggle" id="themeToggle">
+          <button class="active" id="themeDark">🌙</button>
+          <button id="themeLight">☀️</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="project-detail software-container">
+      <a class="btn" href="../tools.html#qhtube" style="margin-bottom:24px;" data-i18n="soft.back_home">← Quay lại</a>
+
+      <span class="section-label" data-i18n="soft.detail">CHI TIẾT PHẦN MỀM</span>
+      <h1>QHTube</h1>
+      <p class="detail-desc" data-i18n="qhtube.desc">Ứng dụng xem YouTube và nghe nhạc trên Windows. Không quảng cáo, không cần trình duyệt.</p>
+
+      <div class="fm-actions">
+        <!-- Link, số phiên bản và dung lượng được lấy tự động từ GitHub Releases (xem script cuối trang) -->
+        <a class="btn primary" id="download" href="https://github.com/Dinh-Ngoc-Quang-Huy/QHTube/releases/latest">
+          <span data-i18n="qhtube.download">⬇ Tải bản cài đặt</span><span id="release"></span>
+        </a>
+      </div>
+      <p class="fm-note" data-i18n="qhtube.require">Yêu cầu Windows 10 hoặc 11, 64-bit. File chưa được ký số: nếu Windows hiện "Windows protected your PC", bấm More info → Run anyway. QHTube là dự án độc lập, không liên kết với Google hay YouTube.</p>
+
+      <img class="fm-cover" src="../images/QHTube.svg" alt="QHTube" />
+
+      <div class="fm-grid">
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f1_title">Minibar</h3>
+          <p data-i18n="qhtube.f1">Thanh điều khiển nhỏ nổi trên màn hình, ẩn biểu tượng taskbar. Kéo để di chuyển, kéo góc để phóng to, thu nhỏ.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f2_title">Picture in picture</h3>
+          <p data-i18n="qhtube.f2">Cửa sổ video nổi, double click hai bên để tua, có nút video trước và video sau.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f3_title">Né sếp</h3>
+          <p data-i18n="qhtube.f3">Trong Picture in picture, đưa chuột ra ngoài là màn hình đen. Chọn vẫn phát tiếng hoặc tạm dừng.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f4_title">Chế độ nghe nhạc</h3>
+          <p data-i18n="qhtube.f4">Thanh phát nhạc và trang Đang phát.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f5_title">Đề xuất theo tài khoản</h3>
+          <p data-i18n="qhtube.f5">Kết nối phiên trình duyệt để Trang chủ và danh sách Tiếp theo giống youtube.com.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f6_title">Không quảng cáo</h3>
+          <p data-i18n="qhtube.f6">Có sẵn SponsorBlock, DeArrow và Return YouTube Dislike.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f7_title">Tải video, âm thanh</h3>
+          <p data-i18n="qhtube.f7">Lưu video hoặc âm thanh qua yt-dlp.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f8_title">Tự cập nhật</h3>
+          <p data-i18n="qhtube.f8">Kiểm tra bản mới khi mở app, đối chiếu mã SHA-256 rồi tự cài.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="qhtube.f9_title">Không cần trình duyệt</h3>
+          <p data-i18n="qhtube.f9">Ứng dụng Windows riêng, cài cho tài khoản của bạn, không cần quyền admin.</p>
+        </div>
+      </div>
+
+      <div class="detail-card">
+        <h2 data-i18n="qhtube.credit_title">Nguồn gốc và giấy phép</h2>
+        <p data-i18n="qhtube.credit">QHTube được phát triển từ mã nguồn Stream Tube của Avaneesh Inamdar, phát hành theo giấy phép MIT.</p>
+        <p><a href="https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop" target="_blank" rel="noopener noreferrer">Stream Tube © Avaneesh Inamdar ↗</a></p>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> <span data-i18n="footer.copy">Đinh Ngọc Quang Huy</span></footer>
+  </main>
+
+  <script src="../lang.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const themeDark = document.getElementById("themeDark");
+    const themeLight = document.getElementById("themeLight");
+    function setTheme(mode) {
+      const light = mode === "light";
+      document.body.classList.toggle("light", light);
+      themeLight.classList.toggle("active", light);
+      themeDark.classList.toggle("active", !light);
+      localStorage.setItem("portfolio-theme", mode);
+    }
+    setTheme(localStorage.getItem("portfolio-theme") || "dark");
+    themeDark.addEventListener("click", () => setTheme("dark"));
+    themeLight.addEventListener("click", () => setTheme("light"));
+
+    const langBtns = document.querySelectorAll("#langToggle button");
+    function markLang(lang) {
+      langBtns.forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+    }
+    langBtns.forEach(b => b.addEventListener("click", () => {
+      markLang(b.dataset.lang);
+      applyLanguage(b.dataset.lang);
+    }));
+    markLang(localStorage.getItem("portfolio-lang") || "vi");
+
+    document.getElementById("menuBtn").addEventListener("click", () => {
+      document.getElementById("mainNav").classList.toggle("open");
+    });
+
+    // Lấy bản phát hành mới nhất. Nếu lỗi, nút vẫn dẫn tới trang Releases mới nhất.
+    fetch("https://api.github.com/repos/Dinh-Ngoc-Quang-Huy/QHTube/releases/latest")
+      .then(res => res.ok ? res.json() : Promise.reject(res.status))
+      .then(release => {
+        const file = release.assets.find(a => a.name.endsWith("-setup.exe"));
+        if (!file) return;
+        const version = release.tag_name.replace(/^v/, "");
+        const size = Math.round(file.size / 1e6);
+        document.getElementById("download").href = file.browser_download_url;
+        document.getElementById("release").textContent = ` ${version} (~${size} MB)`;
+      })
+      .catch(err => console.warn("Không lấy được bản mới nhất:", err));
+  </script>
+</body>
+</html>
