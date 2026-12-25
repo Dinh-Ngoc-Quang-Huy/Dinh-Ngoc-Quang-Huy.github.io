@@ -505,6 +505,8 @@ const translations = {
   "entertainment.game_desc": { vi: "Game ném tọa độ nhiều người chơi với thú cưng 3D, nhiều vũ khí và chế độ đấu máy, chơi chung hoặc online.", en: "A multiplayer trajectory game with 3D pets, varied weapons, and AI, local multiplayer, or online modes." },
   "entertainment.play": { vi: "▶ Chơi ngay", en: "▶ Play now" },
   "entertainment.details": { vi: "Xem chi tiết", en: "Details" },
+  "entertainment.cat_title": { vi: "QH - Mèo Meow", en: "QH - Meow Cat" },
+  "entertainment.cat_desc": { vi: "Thú cưng nhỏ chạy theo con trỏ chuột: vỗ, kêu meo, vờn cuộn len và lăn ra ngủ.", en: "A tiny pet that follows your cursor: it swats, meows, chases yarn and dozes off." },
   "game.page_title": { vi: "Ném Đá Giấu Tay | Quang Huy", en: "Ném Đá Giấu Tay | Quang Huy" },
   "game.title": { vi: "Ném Đá Giấu Tay", en: "Ném Đá Giấu Tay" },
   "game.desc": { vi: "Game ném tọa độ nhiều người chơi lấy cảm hứng từ Party Animals và Gunny Online. Chọn thú cưng, căn góc và lực ném để thi đấu cùng bạn bè.", en: "A multiplayer trajectory game inspired by Party Animals and Gunny Online. Pick a pet, aim your angle and power, and play with friends." },
