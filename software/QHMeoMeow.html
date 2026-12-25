@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meomeow.page_title">QHMeoMeow | Quang Huy</title>
+  <meta name="description" content="QHMeoMeow — thú cưng nhỏ sống trên màn hình Windows.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" href="../images/QH_Tools.ico" type="image/x-icon">
+  <style>
+    .software-container { max-width: 1100px !important; }
+    .fm-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+    .fm-note { color: var(--text-muted); font-size: 13px; margin-bottom: 32px; }
+    .fm-cover { width: 100%; height: auto; display: block; margin: 0 0 40px; border-radius: var(--radius-lg); border: 1px solid var(--border); }
+    .fm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+    .fm-grid .detail-card { margin: 0; padding: 20px; }
+    .fm-grid h3 { font-size: 16px; margin-bottom: 8px; }
+    .fm-grid p, .detail-card > p { color: var(--text-secondary); font-size: 14px; }
+    .detail-card a { color: var(--accent); }
+    .fm-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 40px; }
+    .fm-shots img { width: 100%; height: auto; display: block; border-radius: var(--radius-lg); border: 1px solid var(--border); }
+    @media (max-width: 700px) { .fm-shots { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .fm-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .fm-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row">
+      <a href="../index.html" class="logo">QuangHuy</a>
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="mainNav">
+        <a href="../index.html#about" data-i18n="nav.about">Giới thiệu</a>
+        <a href="../projects.html" data-i18n="nav.projects">Dự án</a>
+        <a href="../tools.html" data-i18n="nav.software">Phần mềm</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" id="langToggle">
+          <button class="active" data-lang="vi">VIE</button>
+          <button data-lang="en">ENG</button>
+        </div>
+        <div class="theme-toggle" id="themeToggle">
+          <button class="active" id="themeDark">🌙</button>
+          <button id="themeLight">☀️</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="project-detail software-container">
+      <a class="btn" href="../tools.html#meomeow" style="margin-bottom:24px;" data-i18n="soft.back_home">← Quay lại</a>
+
+      <span class="section-label" data-i18n="soft.detail">CHI TIẾT PHẦN MỀM</span>
+      <h1>QHMeoMeow</h1>
+      <p class="detail-desc" data-i18n="meomeow.desc">Thú cưng nhỏ sống trên màn hình Windows: đi theo chuột, tự đi dạo, chơi cuộn len và kêu meo.</p>
+
+      <div class="fm-actions">
+        <a class="btn primary" href="../meo/" data-i18n="meomeow.online">▶ Xem thử online</a>
+        <!-- Link, số phiên bản và dung lượng được lấy tự động từ GitHub Releases (xem script cuối trang) -->
+        <a class="btn" id="download" href="https://github.com/Dinh-Ngoc-Quang-Huy/QH-Meow-Meow/releases/latest">
+          <span data-i18n="meomeow.download">⬇ Tải phần mềm</span><span id="release"></span>
+        </a>
+      </div>
+      <p class="fm-note" data-i18n="meomeow.require">Yêu cầu Windows 10 hoặc 11, 64-bit. File chưa được ký số: nếu Windows hiện "Windows protected your PC", bấm More info → Run anyway. Bản xem thử online chạy ngay trong trình duyệt, chưa có các tính năng trên màn hình máy tính.</p>
+
+      <img class="fm-cover" src="../images/QHMeoMeow-app.png" alt="Cửa sổ app QHMeoMeow" />
+
+      <div class="fm-grid">
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f1_title">Đi theo chuột</h3>
+          <p data-i18n="meomeow.f1">Mèo chạy theo con trỏ, ngồi chờ, buồn thì lăn ra ngủ. Bấm chuột là nó vỗ.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f2_title">Thả tự do</h3>
+          <p data-i18n="meomeow.f2">Tự đi dạo khắp màn hình, tự làm trò và lâu lâu kêu meo.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f3_title">Chơi cuộn len</h3>
+          <p data-i18n="meomeow.f3">Khi thả tự do, mèo đuổi theo, đẩy cuộn len lăn vòng vòng.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f4_title">Kéo đi chỗ khác</h3>
+          <p data-i18n="meomeow.f4">Che chỗ đang làm thì giữ chuột trái kéo nó sang bên.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f5_title">Bảy thú cưng</h3>
+          <p data-i18n="meomeow.f5">Mèo đen, mèo cam, chó nâu, pug, lạp xưởng, hamster và thỏ.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f6_title">Tiếng kêu</h3>
+          <p data-i18n="meomeow.f6">Kêu meo, gừ gừ, vỗ chân; kéo thanh để chỉnh âm lượng.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f7_title">Gọn nhẹ</h3>
+          <p data-i18n="meomeow.f7">File cài khoảng 4 MB, mèo trên màn hình dùng khoảng 20 MB RAM.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f8_title">Khởi động cùng Windows</h3>
+          <p data-i18n="meomeow.f8">Bật lên là mèo tự có mặt mỗi lần mở máy.</p>
+        </div>
+        <div class="detail-card">
+          <h3 data-i18n="meomeow.f9_title">Tự cập nhật</h3>
+          <p data-i18n="meomeow.f9">Có bản mới thì tải về, đối chiếu mã SHA-256 rồi tự cài.</p>
+        </div>
+      </div>
+
+      <div class="fm-shots">
+        <img src="../images/QHMeoMeow-yarn.png" alt="Mèo đen vờn cuộn len" loading="lazy" />
+        <img src="../images/QHMeoMeow-pets.png" alt="Bảy thú cưng trong QHMeoMeow" loading="lazy" />
+      </div>
+
+      <div class="detail-card">
+        <h2 data-i18n="meomeow.credit_title">Nguồn gốc</h2>
+        <p data-i18n="meomeow.credit">Bộ xương, hoạt ảnh và âm thanh: Cat cursor của @bitan_builds.</p>
+        <p><a href="https://x.com/bitan_builds" target="_blank" rel="noopener noreferrer">@bitan_builds ↗</a></p>
+      </div>
+    </section>
+
+    <footer class="footer">© <span id="year"></span> <span data-i18n="footer.copy">Đinh Ngọc Quang Huy</span></footer>
+  </main>
+
+  <script src="../lang.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const themeDark = document.getElementById("themeDark");
+    const themeLight = document.getElementById("themeLight");
+    function setTheme(mode) {
+      const light = mode === "light";
+      document.body.classList.toggle("light", light);
+      themeLight.classList.toggle("active", light);
+      themeDark.classList.toggle("active", !light);
+      localStorage.setItem("portfolio-theme", mode);
+    }
+    setTheme(localStorage.getItem("portfolio-theme") || "dark");
+    themeDark.addEventListener("click", () => setTheme("dark"));
+    themeLight.addEventListener("click", () => setTheme("light"));
+
+    const langBtns = document.querySelectorAll("#langToggle button");
+    function markLang(lang) {
+      langBtns.forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+    }
+    langBtns.forEach(b => b.addEventListener("click", () => {
+      markLang(b.dataset.lang);
+      applyLanguage(b.dataset.lang);
+    }));
+    markLang(localStorage.getItem("portfolio-lang") || "vi");
+
+    document.getElementById("menuBtn").addEventListener("click", () => {
+      document.getElementById("mainNav").classList.toggle("open");
+    });
+
+    // Lấy bản phát hành mới nhất. Nếu lỗi, nút vẫn dẫn tới trang Releases mới nhất.
+    fetch("https://api.github.com/repos/Dinh-Ngoc-Quang-Huy/QH-Meow-Meow/releases/latest")
+      .then(res => res.ok ? res.json() : Promise.reject(res.status))
+      .then(release => {
+        const file = release.assets.find(a => a.name.endsWith("-Setup.exe"));
+        if (!file) return;
+        const version = release.tag_name.replace(/^v/, "");
+        const size = Math.round(file.size / 1e6);
+        document.getElementById("download").href = file.browser_download_url;
+        document.getElementById("release").textContent = ` ${version} (~${size} MB)`;
+      })
+      .catch(err => console.warn("Không lấy được bản mới nhất:", err));
+  </script>
+</body>
+</html>
