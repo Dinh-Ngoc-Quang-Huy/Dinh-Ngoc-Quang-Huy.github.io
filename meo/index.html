@@ -77,6 +77,7 @@
 <nav aria-label="Các trạng thái"></nav>
 <footer><small>Bộ xương và hoạt ảnh: Cat cursor của @bitan_builds</small></footer>
 <script src="cat.min.js"></script>
+<script src="pets.js"></script>
 <script src="sounds.js"></script>
 <script>
 "use strict";
@@ -84,7 +85,7 @@ const SCALE = 1.5;   // cỡ thú
 
 const canvas = document.querySelector('canvas'), ctx = canvas.getContext('2d');
 const soundBtn = document.getElementById('sound');
-const NAMES = {black:'Mèo đen', orange:'Mèo cam', dog:'Chó nâu', pug:'Pug', dachshund:'Lạp xưởng', hamster:'Hamster', rabbit:'Thỏ'};
+const NAMES = {black:'Mèo đen', orange:'Mèo cam', dog:'Chó nâu', pug:'Pug', dachshund:'Lạp xưởng', hamster:'Hamster', rabbit:'Thỏ', fox:'Cáo', capybara:'Capybara'};
 let coat = 'black';
 let controller, detach, W, H, last = performance.now();
 const yarn = {x:innerWidth*.72, y:innerHeight*.68, vx:0, vy:0, roll:0, drag:false, time:0};
@@ -126,8 +127,12 @@ for (const type of ['pointerdown','keydown','touchend']) addEventListener(type, 
 unlock();
 
 const ready = name => soundOn && audio && audio.state === 'running' && !document.hidden && buffers[name];
+Object.assign(JV.voices, {
+  fox:      {loud:['arf1','arf2','arf3'], soft:['peep1','peep2'], happy:'pant', sleep:'dogsleep'},
+  capybara: {loud:['peep1','peep2'], soft:['peep1','peep2'], happy:'nibble', sleep:'hamsleep'},
+});
 const voice = () => JV.voices[CatRig.animal] || JV.voices.cat;
-const pitch = () => CatRig.coat === 'orange' ? .88 : CatRig.coat === 'black' ? 1.06 : 1;
+const pitch = () => CatRig.coat === 'capybara' ? .75 : CatRig.coat === 'orange' ? .88 : CatRig.coat === 'black' ? 1.06 : 1;
 const pick = list => list[Math.floor(Math.random()*list.length)];
 function source(name, rate, volume){
   const src = audio.createBufferSource(), gain = audio.createGain();
@@ -251,7 +256,7 @@ const MOVES = [
 ];
 const nav = document.querySelector('nav');
 // tên tiếng kêu theo từng loài
-const callName = () => ({dog:'Sủa', pug:'Sủa', dachshund:'Sủa', hamster:'Kêu chít', rabbit:'Dậm chân'})[CatRig.animal] || 'Kêu meo';
+const callName = () => ({dog:'Sủa', pug:'Sủa', dachshund:'Sủa', hamster:'Kêu chít', rabbit:'Dậm chân', fox:'Kêu', capybara:'Kêu'})[CatRig.animal] || 'Kêu meo';
 for (const move of MOVES){
   const el = document.createElement('button'); el.type = 'button';
   el.innerHTML = '<i></i><canvas width="248" height="184" aria-hidden="true"></canvas><span></span>';
